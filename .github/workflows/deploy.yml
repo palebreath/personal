@@ -20,3 +20,7 @@ jobs:
             **/.git*
             **/.git*/**
             **/.github/**
+            data/**
+            docs/**
+            **/*.md
+            perms.sh
